@@ -1,0 +1,126 @@
+body {
+    font-family: monospace;
+    background-color: lightgrey;
+}
+
+/* style the heading*/
+#heading {
+    text-align: center;
+    font-size: 2rem;
+}
+
+#heading h1 {
+    color: red;
+}
+
+hr {
+    height: 5px;
+    background-color: black;
+}
+
+/* style the buttons */
+#controls {
+     display: flex;
+     justify-content: space-evenly;
+     margin: 5%;
+}
+
+#controls button {
+    padding: 10px 30px;
+    font-size: 3rem;
+    border-radius: 10px;
+    width: 30%;
+    font-family: monospace;
+}
+
+#begin-container {
+    text-align: center;
+}
+
+#begin-container button {
+    padding: 10px 30px;
+    font-size: 3rem;
+    width: 25%;
+    border-radius: 50%;
+    font-family: monospace;
+}
+
+#lost {
+    background-color: hsl(0, 100%, 50%);
+}
+
+#lost:hover {
+    background-color:  hsl(0, 100%, 40%);
+}
+
+#found {
+    background-color: hsl(120, 100%, 50%);
+}
+
+#found:hover {
+    background-color: hsl(120, 100%, 40%);
+}
+
+#begin {
+    background-color: hsl(167, 61%, 42%);
+}
+
+#begin:hover {
+    background-color: hsl(167, 61%, 32%);
+}
+ 
+
+/* style for lostPage */
+/* style the table */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+#table {
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+    text-align: left;
+}
+
+#createPost {
+    margin: 20px;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    background-color: hsl(167, 61%, 42%);
+    color: white;
+    border: none;
+}
+
+#createPost:hover {
+    background-color: hsl(167, 61%, 32%);
+}
+
+/* style for lostCreate page */
+#lostItemForm {
+    width: 50%;
+    margin: auto;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* style for foundCreate page */
+#foundItemForm {
+    width: 50%;
+    margin: auto;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+#Post {
+    text-align: center;
+}
+
+#createPost {
+    margin-left: 10%;
+}
